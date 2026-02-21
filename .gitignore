@@ -1,0 +1,13 @@
+node_modules/
+dist/
+.output/
+.nuxt/
+.wrangler/
+.env
+.env.local
+.dev.vars
+*.log
+.DS_Store
+drizzle/meta/
+.claude/settings.local.json
+.idea

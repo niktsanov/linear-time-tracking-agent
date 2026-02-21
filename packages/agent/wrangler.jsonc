@@ -1,0 +1,9 @@
+{
+  "name": "linear-time-tracker-agent",
+  "main": "src/index.ts",
+  "compatibility_date": "2025-01-29",
+  "compatibility_flags": ["nodejs_compat"],
+  // Set these via `wrangler secret put` or in .dev.vars
+  // DATABASE_URL, LINEAR_CLIENT_ID, LINEAR_CLIENT_SECRET, LINEAR_WEBHOOK_SECRET, WORKER_URL
+  "vars": {}
+}

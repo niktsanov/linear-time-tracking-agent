@@ -1,0 +1,26 @@
+{
+  "name": "linear-time-tracking-agent",
+  "private": true,
+  "workspaces": [
+    "packages/*"
+  ],
+  "scripts": {
+    "dev:agent": "npm run dev -w @linear-time-tracker/agent",
+    "dev:dashboard": "dotenv -e .env -- npm run dev -w @linear-time-tracker/dashboard",
+    "db:generate": "dotenv -e .env -- npm run generate -w @linear-time-tracker/db",
+    "db:migrate": "dotenv -e .env -- npm run migrate -w @linear-time-tracker/db",
+    "db:studio": "dotenv -e .env -- npm run studio -w @linear-time-tracker/db",
+    "docker:db:up": "docker compose up -d db",
+    "docker:db:down": "docker compose down",
+    "docker:db:logs": "docker compose logs -f db"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "dependencies": {
+    "drizzle-orm": "^0.45.1"
+  },
+  "devDependencies": {
+    "dotenv-cli": "^11.0.0"
+  }
+}

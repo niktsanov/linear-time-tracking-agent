@@ -1,0 +1,22 @@
+{
+  "name": "@linear-time-tracker/agent",
+  "version": "0.0.1",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "wrangler dev",
+    "deploy": "wrangler deploy",
+    "tail": "wrangler tail"
+  },
+  "dependencies": {
+    "@linear-time-tracker/db": "*",
+    "@linear/sdk": "^58.0.0",
+    "@neondatabase/serverless": "^0.10.4",
+    "drizzle-orm": "^0.38.4"
+  },
+  "devDependencies": {
+    "@cloudflare/workers-types": "^4.20250124.2",
+    "typescript": "^5.7.3",
+    "wrangler": "^4.66.0"
+  }
+}
